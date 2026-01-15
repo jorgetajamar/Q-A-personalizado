@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oráculo de D&D 5e</title>
+    <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
+    
+    <style>
+        :root {
+            --bg-color: #f4e4bc; /* Color pergamino */
+            --text-color: #2c1a12;
+            --accent-color: #8b0000; /* Rojo oscuro fantasía */
+            --card-bg: #fffbf0;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            color: var(--accent-color);
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .search-container {
+            width: 100%;
+            max-width: 600px;
+            position: relative;
+        }
+
+        input {
+            width: 100%;
+            padding: 15px;
+            font-size: 1.2rem;
+            border: 2px solid var(--accent-color);
+            border-radius: 8px;
+            background: var(--card-bg);
+            font-family: 'Georgia', serif;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            outline: none;
+        }
+
+        .results-container {
+            width: 100%;
+            max-width: 800px;
+            margin-top: 30px;
+            display: grid;
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid #d4c4a8;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            transition: transform 0.2s;
+            border-left: 5px solid var(--accent-color);
+        }
+
+        .card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: var(--accent-color);
+        }
+
+        .tag {
+            display: inline-block;
+            background: #e0d0b0;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+        
+        #loading {
+            display: none;
+            color: var(--accent-color);
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>El Oráculo de D&D</h1>
+        <p>Haz una pregunta sobre las reglas (ej: "ataque oportunidad", "muerte", "CA")</p>
+    </header>
+
+    <div class="search-container">
+        <input type="text" id="searchInput" placeholder="Escribe tu duda aquí...">
+    </div>
+    
+    <p id="loading">Cargando base de conocimiento...</p>
+
+    <div class="results-container" id="results">
+        </div>
+
+    <script>
+        let fuse; // Variable para el motor de búsqueda
+        let data = [];
+
+        // 1. Cargar los datos (JSON)
+        async function loadData() {
+            const loading = document.getElementById('loading');
+            loading.style.display = 'block';
+            
+            try {
+                const response = await fetch('./datos.json');
+                data = await response.json();
+                
+                // 2. Configuración de OPTIMIZACIÓN (Fuse.js)
+                const options = {
+                    includeScore: true,
+                    threshold: 0.4, // Nivel de "borrosidad" (0.0 exacto, 1.0 coincide todo)
+                    keys: [
+                        { name: 'pregunta', weight: 0.7 }, // Damos más importancia al título
+                        { name: 'tags', weight: 0.2 },     // Importancia media a tags
+                        { name: 'respuesta', weight: 0.1 } // Menos importancia al texto largo
+                    ]
+                };
+                
+                fuse = new Fuse(data, options);
+                loading.style.display = 'none';
+                console.log("Sistema cargado correctamente");
+                
+            } catch (error) {
+                console.error("Error cargando los datos:", error);
+                loading.innerText = "Error: No se pudo cargar la base de datos (datos.json). Si estás probando en local, usa Firefox o un servidor local.";
+            }
+        }
+
+        // 3. Función para mostrar resultados
+        function displayResults(results) {
+            const container = document.getElementById('results');
+            container.innerHTML = ''; // Limpiar anteriores
+
+            if (results.length === 0) {
+                container.innerHTML = '<p style="text-align:center; opacity:0.6">No encuentro respuesta en los pergaminos...</p>';
+                return;
+            }
+
+            results.forEach(result => {
+                const item = result.item; // Fuse devuelve el objeto dentro de 'item'
+                
+                const card = document.createElement('div');
+                card.className = 'card';
+                
+                // Generar HTML de los tags
+                const tagsHtml = item.tags.map(tag => `<span class="tag">#${tag}</span>`).join('');
+
+                card.innerHTML = `
+                    <h3>${item.pregunta}</h3>
+                    <p>${item.respuesta}</p>
+                    <small>Categoría: ${item.categoria}</small><br>
+                    <div style="margin-top:5px">${tagsHtml}</div>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        // 4. Escuchar al usuario
+        document.getElementById('searchInput').addEventListener('input', (e) => {
+            const query = e.target.value;
+            
+            if (!query) {
+                document.getElementById('results').innerHTML = '';
+                return;
+            }
+
+            if (fuse) {
+                const results = fuse.search(query);
+                displayResults(results);
+            }
+        });
+
+        // Iniciar sistema
+        loadData();
+    </script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "pregunta": "¿Qué es una Tirada de Salvación?",
+    "respuesta": "Una tirada de salvación representa un intento de resistir un hechizo, una trampa, un veneno, una enfermedad o una amenaza similar. No decides cuándo hacerla; te ves obligado a hacerla porque tu personaje está en riesgo.",
+    "categoria": "Reglas Básicas",
+    "tags": ["resistir", "hechizo", "veneno", "trampa"]
+  },
+  {
+    "id": 2,
+    "pregunta": "¿Cómo funciona la Clase de Armadura (CA)?",
+    "respuesta": "La Clase de Armadura (CA) representa lo difícil que es herirte en combate. Un ataque te impacta si la tirada es igual o superior a tu CA. Sin armadura, tu CA es generalmente 10 + tu modificador de Destreza.",
+    "categoria": "Combate",
+    "tags": ["defensa", "golpe", "impacto", "destreza"]
+  },
+  {
+    "id": 3,
+    "pregunta": "¿Qué ocurre si mis Puntos de Golpe llegan a 0?",
+    "respuesta": "Si el daño no te mata instantáneamente, caes inconsciente. Debes realizar tiradas de salvación contra muerte al inicio de tus turnos: 10 o más es un éxito, menos es un fallo. 3 éxitos te estabilizan, 3 fallos y mueres.",
+    "categoria": "Combate",
+    "tags": ["muerte", "inconsciente", "daño", "vida"]
+  },
+  {
+    "id": 4,
+    "pregunta": "¿Qué es la Ventaja y Desventaja?",
+    "respuesta": "Si tienes Ventaja, tiras dos d20 y te quedas con el resultado más alto. Si tienes Desventaja, tiras dos d20 y te quedas con el más bajo.",
+    "categoria": "Mecánicas",
+    "tags": ["dado", "tirada", "bonus", "penalización"]
+  },
+  {
+    "id": 5,
+    "pregunta": "¿Cómo funciona el Ataque de Oportunidad?",
+    "respuesta": "Puedes realizar un ataque de oportunidad cuando una criatura hostil que puedes ver sale de tu alcance. Usas tu reacción para hacer un ataque cuerpo a cuerpo contra esa criatura.",
+    "categoria": "Combate",
+    "tags": ["reacción", "huir", "movimiento", "alcance"]
+  },
+  {
+    "id": 6,
+    "pregunta": "¿Qué es una Acción Adicional?",
+    "respuesta": "Es una acción extra que puedes tomar en tu turno, pero solo si una habilidad especial, hechizo o rasgo de clase te permite hacerlo específicamente.",
+    "categoria": "Turno",
+    "tags": ["bonus action", "rápido", "turno"]
+  },
+  {
+    "id": 7,
+    "pregunta": "¿Cuánto dura un descanso corto?",
+    "respuesta": "Un descanso corto es un periodo de inactividad de al menos 1 hora, durante el cual no haces nada más extenuante que comer, beber, leer o vendar heridas.",
+    "categoria": "Descanso",
+    "tags": ["curar", "recuperar", "hora"]
+  }
+]
