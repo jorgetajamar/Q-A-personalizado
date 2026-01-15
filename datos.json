@@ -47,5 +47,145 @@
     "respuesta": "Un descanso corto es un periodo de inactividad de al menos 1 hora, durante el cual no haces nada más extenuante que comer, beber, leer o vendar heridas.",
     "categoria": "Descanso",
     "tags": ["curar", "recuperar", "hora"]
+  },
+  {
+    "id": 8,
+    "pregunta": "¿Cuál es la diferencia entre Jugador y Dungeon Master (DM)?",
+    "respuesta": "El Jugador crea y controla a un único personaje (héroe) e interactúa con el mundo. El DM (Director de Juego) es el narrador: controla a los monstruos, los NPCs, describe los escenarios y arbitra las reglas.",
+    "categoria": "Conceptos Básicos",
+    "tags": ["rol", "master", "narrador", "diferencia"]
+  },
+  {
+    "id": 9,
+    "pregunta": "¿Qué hace un Bárbaro?",
+    "respuesta": "Es un guerrero primitivo que usa la Furia para entrar en un estado de frenesí en combate, ganando resistencia al daño y fuerza bruta.",
+    "categoria": "Clases",
+    "tags": ["furia", "tanque", "daño", "fuerza"]
+  },
+  {
+    "id": 10,
+    "pregunta": "¿Qué hace un Bardo?",
+    "respuesta": "Usa la música y la oratoria para realizar magia. Es experto en inspirar aliados, confundir enemigos y tiene gran versatilidad en habilidades.",
+    "categoria": "Clases",
+    "tags": ["apoyo", "carisma", "curar", "inspiración"]
+  },
+  {
+    "id": 11,
+    "pregunta": "¿Qué hace un Clérigo?",
+    "respuesta": "Un intermediario entre el mundo mortal y los dioses. Usa magia divina para curar heridas, proteger aliados o castigar enemigos con el poder de su fe.",
+    "categoria": "Clases",
+    "tags": ["curar", "sanador", "dioses", "magia"]
+  },
+  {
+    "id": 12,
+    "pregunta": "¿Qué hace un Druida?",
+    "respuesta": "Un sacerdote de la Vieja Fe que canaliza el poder de la naturaleza. Puede lanzar hechizos elementales y transformarse en bestias salvajes (Forma Salvaje).",
+    "categoria": "Clases",
+    "tags": ["naturaleza", "transformación", "animal", "magia"]
+  },
+  {
+    "id": 13,
+    "pregunta": "¿Qué hace un Guerrero?",
+    "respuesta": "Un maestro del combate marcial, experto en el uso de todas las armas y armaduras. Es la clase más versátil en técnicas de lucha física.",
+    "categoria": "Clases",
+    "tags": ["luchador", "armas", "soldado", "ataque"]
+  },
+  {
+    "id": 14,
+    "pregunta": "¿Qué hace un Monje?",
+    "respuesta": "Un maestro de las artes marciales que usa la energía mística del Ki para potenciar sus golpes desarmados, moverse rápido y esquivar ataques.",
+    "categoria": "Clases",
+    "tags": ["artes marciales", "puñetazo", "ki", "velocidad"]
+  },
+  {
+    "id": 15,
+    "pregunta": "¿Qué hace un Paladín?",
+    "respuesta": "Un guerrero santo atado a un juramento sagrado. Combina habilidad marcial con magia divina para sanar y destruir el mal con su 'Smite' (Castigo Divino).",
+    "categoria": "Clases",
+    "tags": ["tanque", "sagrado", "juramento", "castigo"]
+  },
+  {
+    "id": 16,
+    "pregunta": "¿Qué hace un Explorador (Ranger)?",
+    "respuesta": "Un guerrero que usa habilidades marciales y magia natural para combatir amenazas en los límites de la civilización. Experto rastreador y cazador.",
+    "categoria": "Clases",
+    "tags": ["arco", "rastrear", "naturaleza", "cazador"]
+  },
+  {
+    "id": 17,
+    "pregunta": "¿Qué hace un Pícaro?",
+    "respuesta": "Un canalla que usa el sigilo, la astucia y la precisión. Famoso por su Ataque Furtivo que hace mucho daño si tiene ventaja o un aliado cerca.",
+    "categoria": "Clases",
+    "tags": ["sigilo", "robo", "trampas", "asesino"]
+  },
+  {
+    "id": 18,
+    "pregunta": "¿Qué hace un Hechicero?",
+    "respuesta": "Un lanzador de conjuros con magia innata, derivada de un linaje (como dragones). Usa la Metamagia para alterar sus hechizos en tiempo real.",
+    "categoria": "Clases",
+    "tags": ["magia", "carisma", "innato", "fuego"]
+  },
+  {
+    "id": 19,
+    "pregunta": "¿Qué hace un Brujo (Warlock)?",
+    "respuesta": "Obtiene su magia mediante un pacto con una entidad extraplanar poderosa. Tiene pocos espacios de conjuro pero se recargan en descansos cortos.",
+    "categoria": "Clases",
+    "tags": ["pacto", "eldritch blast", "magia oscura", "patrón"]
+  },
+  {
+    "id": 20,
+    "pregunta": "¿Qué hace un Mago?",
+    "respuesta": "Un estudioso de la magia arcana capaz de manipular la realidad. Aprende hechizos de libros y tiene la lista de conjuros más amplia del juego.",
+    "categoria": "Clases",
+    "tags": ["libro", "inteligencia", "estudioso", "conjuros"]
+  },
+  {
+    "id": 21,
+    "pregunta": "Raza: Humano",
+    "respuesta": "Los más adaptables y ambiciosos de todas las razas comunes. Tienen una gran variedad de gustos, morales y costumbres en las muchas tierras donde se asientan.",
+    "categoria": "Razas",
+    "tags": ["versátil", "común", "adaptable"]
+  },
+  {
+    "id": 22,
+    "pregunta": "Raza: Elfo",
+    "respuesta": "Un pueblo mágico de gracia sobrenatural, viviendo en el mundo pero no completamente parte de él. Tienen visión en la oscuridad y resistencia a encantos.",
+    "categoria": "Razas",
+    "tags": ["magia", "destreza", "orejas puntiagudas", "bosque"]
+  },
+  {
+    "id": 23,
+    "pregunta": "Raza: Enano",
+    "respuesta": "Audaces y resistentes, conocidos como hábiles guerreros, mineros y trabajadores de la piedra y el metal. Tienen gran constitución.",
+    "categoria": "Razas",
+    "tags": ["resistente", "minero", "hacha", "barba"]
+  },
+  {
+    "id": 24,
+    "pregunta": "Raza: Mediano (Halfling)",
+    "respuesta": "Gente pequeña y práctica que ama la paz, la comida y la comodidad del hogar. Su rasgo 'Afortunado' les permite repetir pifias (1s naturales).",
+    "categoria": "Razas",
+    "tags": ["suerte", "pequeño", "sigilo", "hobbit"]
+  },
+  {
+    "id": 25,
+    "pregunta": "Bestiario: Goblin",
+    "respuesta": "Pequeños humanoides maliciosos que viven en cuevas o ruinas. Son débiles individualmente pero peligrosos en grupo debido a su capacidad de esconderse rápidamente.",
+    "categoria": "Bestiario",
+    "tags": ["enemigo", "baja nivel", "horda", "verde"]
+  },
+  {
+    "id": 26,
+    "pregunta": "Bestiario: Dragón Rojo",
+    "respuesta": "El más icónico monstruo de D&D. Una criatura colosal alada que escupe fuego. Son codiciosos, muy inteligentes y extremadamente peligrosos.",
+    "categoria": "Bestiario",
+    "tags": ["jefe", "fuego", "volar", "tesoro"]
+  },
+  {
+    "id": 27,
+    "pregunta": "Bestiario: Esqueleto",
+    "respuesta": "Restos animados por nigromancia oscura. Son vulnerables al daño contundente (como el de martillos) pero inmunes al veneno.",
+    "categoria": "Bestiario",
+    "tags": ["no muerto", "nigromancia", "huesos", "dungeon"]
   }
 ]
